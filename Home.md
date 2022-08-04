@@ -231,6 +231,16 @@ public class WebMvcConfig extends WebMvcConfiguration {
 
 ```xml
 <dependency>
+    <groupId>tw.com.softleader</groupId>
+    <artifactId>softleader-security-xss</artifactId>
+    <version>1.0.4-SNAPSHOT</version>
+</dependency>
+```
+
+- pom 加上 owasp 依賴
+
+```xml
+<dependency>
     <groupId>org.owasp.encoder</groupId>
     <artifactId>encoder</artifactId>
     <version>1.2.1</version>
