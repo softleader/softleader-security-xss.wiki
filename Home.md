@@ -134,7 +134,7 @@ public class SomeController {
 }
 ```
 
-> 注意: 使用 `@RequestParam` 將無法再拿到跳脫前的值，且如果宣告的是物件, spring 會以跳脫後的值進行轉換
+> 注意: 使用 `@RequestParam` 將無法直接拿到跳脫前的值，且如果宣告的是物件, spring 會以跳脫後的值進行轉換, 可以評估使用 [HtmlUtils. htmlUnescape(String)](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/util/HtmlUtils.html#htmlUnescape(java.lang.String)) 進行反轉
 
 ## Jackson
 
